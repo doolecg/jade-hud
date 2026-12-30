@@ -10,6 +10,8 @@ Ever stared at a mysterious glowing thing in the dark and wondered what on earth
 
 ![Hovering over an Ancient Gewstone](docs/images/hover-gemstone.png)
 
+For questions and help, join the [Discord](https://discord.gg/2vVK69Byt2).
+
 ## What it shows
 
 - **The name** of whatever is under your cursor, with its icon.
